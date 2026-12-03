@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de endereço</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Consulta de endereço</h1>
+    <p class="subtitulo">Busca de endereço pela API ViaCEP</p>
+
+    <form id="formulario" novalidate>
+      <label for="cep">Informe o CEP</label>
+      <div class="linha">
+        <input type="text" id="cep" placeholder="01001-000" maxlength="9" autocomplete="postal-code">
+        <button type="submit" id="botao">Consultar</button>
+      </div>
+    </form>
+
+    <p id="mensagem" role="status" aria-live="polite"></p>
+
+    <dl id="resultado" hidden>
+      <div class="largo"><dt>CEP</dt><dd id="res-cep"></dd></div>
+      <div class="largo"><dt>Logradouro</dt><dd id="res-logradouro"></dd></div>
+      <div class="largo"><dt>Bairro</dt><dd id="res-bairro"></dd></div>
+      <div><dt>Cidade</dt><dd id="res-cidade"></dd></div>
+      <div><dt>Estado</dt><dd id="res-estado"></dd></div>
+    </dl>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
